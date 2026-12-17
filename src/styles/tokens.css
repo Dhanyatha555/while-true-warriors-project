@@ -1,0 +1,81 @@
+@font-face {
+  font-family: 'Minecraft';
+  src: url('../assets/fonts/Minecraft.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'DM Serif Text';
+  src: url('../assets/fonts/DMSerifText-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'DM Serif Text';
+  src: url('../assets/fonts/DMSerifText-Italic.ttf') format('truetype');
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+:root {
+  /* Palette sampled from official COLOR_PALETTE.png */
+  --ink-dark: #353738;
+  --ink-muted: #545959;
+  --night-bg: #24292e;
+  --night-deep: #1b2025;
+
+  --parchment-light: #f3e5c2;
+  --parchment-mid: #e8cfa6;
+  --parchment-soft: #f7f0dc;
+  --cream-sun: #f3f2c0;
+  --gold-cream: #f7ebaa;
+
+  --wood-light: #dcb98a;
+  --wood-mid: #aa7959;
+  --wood-warm: #90625d;
+  --wood-dark: #645552;
+  --wood-border: #4d382b;
+
+  --green-moss: #566560;
+  --green-forest: #67835c;
+  --green-meadow: #78a158;
+  --green-sprout: #8db15d;
+  --green-fresh: #a4c263;
+  --green-glow: #c0d470;
+  --green-pale: #e8eeaa;
+
+  --teal-deep: #5f7a79;
+  --teal-mid: #6e967c;
+  --teal-mint: #9bd4c3;
+  --sky-deep: #4a588e;
+  --sky-mid: #658ca1;
+  --sky-light: #99c5de;
+
+  --twilight-deep: #504086;
+  --twilight-mid: #685d9e;
+  --twilight-soft: #bCAFDE;
+
+  --berry-deep: #8a4a70;
+  --berry-mid: #a35b70;
+  --berry-rose: #d99a9a;
+  --berry-blush: #e8b5ac;
+
+  --amber-gold: #d79e61;
+  --amber-sun: #eeba77;
+  --amber-bright: #f2cf8c;
+
+  --font-title: 'Minecraft', monospace;
+  --font-body: 'DM Serif Text', Georgia, serif;
+
+  --shadow-pixel: 0 6px 0 rgba(53, 55, 56, 0.22);
+  --shadow-card: 0 12px 28px rgba(36, 41, 46, 0.16);
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+}
+

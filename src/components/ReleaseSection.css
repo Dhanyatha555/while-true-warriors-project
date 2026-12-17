@@ -1,0 +1,131 @@
+.release-banner {
+  padding: 2.5rem 2rem;
+  border-radius: var(--radius-lg);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+}
+
+.release-banner__top {
+  max-width: 680px;
+}
+
+.release-cards {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.release-card {
+  background: rgba(243, 229, 194, 0.08);
+  border: 2px solid rgba(220, 185, 138, 0.35);
+  border-radius: 12px;
+  padding: 1.2rem 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.release-card svg {
+  color: var(--amber-bright);
+  margin-bottom: 0.15rem;
+}
+
+.release-card span {
+  font-family: var(--font-title);
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #cdd5c8;
+}
+
+.release-card strong {
+  font-family: var(--font-title);
+  font-size: 1.05rem;
+  color: var(--gold-cream);
+}
+
+.release-card--free {
+  background: rgba(120, 161, 88, 0.2);
+  border-color: var(--green-glow);
+}
+
+.release-card--free svg {
+  color: var(--green-pale);
+}
+
+.release-countdown {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.85rem;
+}
+
+.release-countdown__label {
+  font-family: var(--font-title);
+  font-size: 0.78rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--green-pale);
+}
+
+.release-countdown__grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.85rem;
+}
+
+.countdown-box {
+  min-width: 88px;
+  padding: 0.85rem 1rem;
+  border-radius: 12px;
+  background: rgba(21, 25, 30, 0.85);
+  border: 3px solid var(--wood-mid);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.countdown-box strong {
+  font-family: var(--font-title);
+  font-size: 1.7rem;
+  color: var(--amber-bright);
+  line-height: 1.1;
+}
+
+.countdown-box span {
+  font-family: var(--font-title);
+  font-size: 0.66rem;
+  text-transform: uppercase;
+  color: #cbd3c7;
+  margin-top: 0.25rem;
+}
+
+.release-cta {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.9rem;
+}
+
+@media (max-width: 860px) {
+  .release-cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 520px) {
+  .release-banner {
+    padding: 1.75rem 1.15rem;
+  }
+
+  .release-cards {
+    grid-template-columns: 1fr;
+  }
+}
+

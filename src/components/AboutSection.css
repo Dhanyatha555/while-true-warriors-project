@@ -1,0 +1,221 @@
+.about__grid {
+  display: grid;
+  grid-template-columns: 1fr 1.08fr;
+  gap: 2rem;
+  align-items: stretch;
+}
+
+.about__story {
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.about__tag {
+  display: inline-block;
+  font-family: var(--font-title);
+  font-size: 0.72rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--green-forest);
+  background: rgba(120, 161, 88, 0.18);
+  padding: 0.25rem 0.65rem;
+  border-radius: 6px;
+  border: 1px solid rgba(103, 131, 92, 0.45);
+  margin-bottom: 0.55rem;
+}
+
+.about__heading {
+  font-family: var(--font-title);
+  font-size: 1.45rem;
+  margin: 0;
+  color: var(--wood-border);
+}
+
+.about__story p {
+  margin: 0;
+  font-size: 1.04rem;
+  color: var(--ink-dark);
+}
+
+.about__facts {
+  margin-top: 0.5rem;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem;
+}
+
+.about__fact {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.6rem;
+  padding: 0.7rem 0.85rem;
+  border-radius: 10px;
+  background: rgba(255, 252, 240, 0.7);
+  border: 2px solid rgba(170, 121, 89, 0.35);
+}
+
+.about__fact svg {
+  color: var(--green-forest);
+  margin-top: 0.15rem;
+  flex-shrink: 0;
+}
+
+.about__fact-label {
+  display: block;
+  font-family: var(--font-title);
+  font-size: 0.68rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--wood-warm);
+}
+
+.about__fact strong {
+  font-size: 0.94rem;
+  color: var(--ink-dark);
+}
+
+.about__postcard {
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.about__postcard-frame {
+  position: relative;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 3px solid var(--wood-border);
+  aspect-ratio: 16 / 9;
+  background: var(--night-deep);
+}
+
+.about__postcard-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.about__postcard-pill {
+  position: absolute;
+  top: 0.75rem;
+  right: 0.75rem;
+  font-family: var(--font-title);
+  font-size: 0.72rem;
+  padding: 0.3rem 0.7rem;
+  border-radius: 999px;
+  background: rgba(36, 41, 46, 0.85);
+  border: 2px solid var(--amber-bright);
+  color: var(--gold-cream);
+}
+
+.about__postcard-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+.about__postcard-title {
+  font-family: var(--font-title);
+  font-size: 1.15rem;
+  margin: 0 0 0.25rem;
+  color: var(--wood-border);
+}
+
+.about__postcard-caption {
+  margin: 0;
+  font-size: 0.96rem;
+  color: var(--ink-muted);
+}
+
+.about__postcard-controls {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  flex-shrink: 0;
+}
+
+.about__icon-btn {
+  width: 34px;
+  height: 34px;
+  border-radius: 8px;
+  border: 2px solid var(--wood-border);
+  background: var(--parchment-soft);
+  color: var(--ink-dark);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background-color 0.15s ease, transform 0.12s ease;
+}
+
+.about__icon-btn:hover {
+  background: var(--amber-bright);
+  transform: translateY(-1px);
+}
+
+.about__counter {
+  font-family: var(--font-title);
+  font-size: 0.78rem;
+  min-width: 38px;
+  text-align: center;
+}
+
+.about__thumbs {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.55rem;
+  margin-top: 0.85rem;
+}
+
+.about__thumb {
+  padding: 0;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 3px solid transparent;
+  cursor: pointer;
+  aspect-ratio: 16 / 9;
+  opacity: 0.72;
+  transition: opacity 0.16s ease, border-color 0.16s ease, transform 0.14s ease;
+}
+
+.about__thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.about__thumb:hover {
+  opacity: 0.95;
+}
+
+.about__thumb.is-active {
+  opacity: 1;
+  border-color: var(--green-meadow);
+  transform: translateY(-2px);
+}
+
+@media (max-width: 920px) {
+  .about__grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 560px) {
+  .about__story {
+    padding: 1.4rem;
+  }
+
+  .about__facts {
+    grid-template-columns: 1fr;
+  }
+
+  .about__postcard-meta {
+    flex-direction: column;
+  }
+}
+
